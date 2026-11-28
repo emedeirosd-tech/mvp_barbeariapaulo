@@ -1,0 +1,244 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f1ec;
+  color: #222;
+}
+
+/* CABEÇALHO */
+
+.topo {
+  background: #111111;
+  padding: 12px 6%;
+  border-bottom: 3px solid #812719;
+}
+
+.cabecalho {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.cabecalho img {
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+}
+
+nav {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #c47b6d;
+}
+
+/* BANNER PRINCIPAL */
+
+.banner {
+  min-height: 390px;
+  background: linear-gradient(90deg, #111111 20%, #351610 100%);
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+}
+
+.banner-conteudo {
+  max-width: 650px;
+}
+
+.subtitulo {
+  color: #c47b6d;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 48px;
+  margin: 18px 0;
+}
+
+.banner p {
+  color: #dddddd;
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 520px;
+}
+
+.botao-banner {
+  display: inline-block;
+  background: #812719;
+  color: white;
+  text-decoration: none;
+  padding: 14px 22px;
+  border-radius: 6px;
+  margin-top: 18px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.botao-banner:hover {
+  background: #193c78;
+}
+
+/* CATÁLOGO */
+
+.catalogo {
+  max-width: 1100px;
+  margin: 55px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.catalogo h2,
+.secao-informativa h2 {
+  color: #193c78;
+  font-size: 30px;
+}
+
+.texto-catalogo {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* CARDS */
+
+#lista-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e5e0dc;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-conteudo {
+  padding: 20px;
+}
+
+.card h3 {
+  color: #193c78;
+  font-size: 21px;
+  margin: 0 0 12px;
+}
+
+.descricao {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 67px;
+}
+
+.preco {
+  color: #812719;
+  font-size: 23px;
+  font-weight: bold;
+  margin: 18px 0;
+}
+
+.card button {
+  width: 100%;
+  padding: 12px;
+  background: #812719;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.card button:hover {
+  background: #193c78;
+}
+
+/* SERVIÇOS E CONTATO */
+
+.secao-informativa {
+  text-align: center;
+  padding: 45px 20px;
+  background: white;
+  margin-top: 25px;
+}
+
+.secao-informativa p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* RODAPÉ */
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  border-top: 3px solid #812719;
+}
+
+/* CELULAR */
+
+@media (max-width: 650px) {
+  .cabecalho {
+    flex-direction: column;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .banner {
+    min-height: 350px;
+    padding: 40px 7%;
+  }
+
+  .banner h1 {
+    font-size: 35px;
+  }
+}
+
